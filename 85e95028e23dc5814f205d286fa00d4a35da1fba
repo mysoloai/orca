@@ -1,0 +1,163 @@
+src/shared/native-chat/input/commands/native-chat-agent-profiles.ts
+  24a5bc81937e4b3c 117
+src/main/runtime/agent-session/naming/structured-chat-naming-runtime.ts
+  24a5bc81937e4b3c 88
+src/main/bots/bot-session-instructions-each-start.test.ts
+  24a5bc81937e4b3c 39
+src/shared/agent-status/presentation/agent-type-icon-agent.ts
+  24a5bc81937e4b3c 14
+src/main/acp/launch/acp-launch-registry.ts
+  24a5bc81937e4b3c 42,191
+src/shared/agent-launch/catalog/tui-agent-config.ts
+  24a5bc81937e4b3c 130
+src/shared/skills/installation/skills-cli-agent-keys.ts
+  24a5bc81937e4b3c 15
+src/shared/bots/bot-record-schemas.ts
+  24a5bc81937e4b3c 39
+src/shared/agent-launch/catalog/tui-agent-selection.ts
+  24a5bc81937e4b3c 33
+src/shared/telemetry/schemas/telemetry-property-schemas.ts
+  24a5bc81937e4b3c 21
+src/main/codemaker/codemaker-acp-launch-spec.ts
+  24a5bc81937e4b3c 1-46
+src/shared/agent-session/options/model-catalog/agent-model-catalog-ownership.ts
+  24a5bc81937e4b3c 25
+src/shared/bots/bot-skill-projects.ts
+  24a5bc81937e4b3c 47
+src/shared/agent-launch/startup/agent-startup-update-prompt.ts
+  24a5bc81937e4b3c 18
+src/renderer/src/i18n/locales/en.json
+  24a5bc81937e4b3c 3070
+src/shared/agent-session/lifecycle/launch/agent-session-setup-commands.ts
+  24a5bc81937e4b3c 91-92
+src/renderer/src/lib/agent-catalog/agent-catalog-entries-primary.ts
+  24a5bc81937e4b3c 64-68
+src/shared/agent-launch/catalog/tui-agent-display-names.ts
+  24a5bc81937e4b3c 19
+src/shared/agent-status/identity/agent-kind.ts
+  24a5bc81937e4b3c 17
+src/shared/agent-status/presentation/agent-type-label.ts
+  24a5bc81937e4b3c 16
+src/shared/agent-launch/catalog/tui-agent.ts
+  24a5bc81937e4b3c 10
+src/shared/agent-launch/permissions/agent-chat-permission-support.ts
+  24a5bc81937e4b3c 40,72
+src/main/acp/launch/acp-instructions.ts
+  24a5bc81937e4b3c 133-135
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "85e95028e23dc5814f205d286fa00d4a35da1fba",
+  "prompts": {
+    "24a5bc81937e4b3c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c34ed2b2-e530-4dd1-afc4-dd8d3300ca73",
+        "model": "deepseek-flash"
+      },
+      "human_author": "tinycat",
+      "messages": [],
+      "total_additions": 87,
+      "total_deletions": 9,
+      "accepted_lines": 78,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "src/shared/agent-launch/catalog/tui-agent-config.ts": {
+          "additions": 7,
+          "deletions": 6,
+          "accepted_lines": 1
+        },
+        "src/shared/skills/installation/skills-cli-agent-keys.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "src/shared/agent-session/options/model-catalog/agent-model-catalog-ownership.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "src/shared/telemetry/schemas/telemetry-property-schemas.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "src/main/acp/launch/acp-launch-registry.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "src/main/runtime/agent-session/naming/structured-chat-naming-runtime.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "src/shared/bots/bot-record-schemas.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "src/shared/agent-status/presentation/agent-type-icon-agent.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "src/main/acp/launch/acp-instructions.ts": {
+          "additions": 3,
+          "accepted_lines": 3
+        },
+        "src/main/bots/bot-session-instructions-each-start.test.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "src/shared/agent-launch/permissions/agent-chat-permission-support.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "src/shared/agent-launch/catalog/tui-agent-selection.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "src/main/codemaker/codemaker-acp-launch-spec.ts": {
+          "additions": 49,
+          "deletions": 3,
+          "accepted_lines": 46
+        },
+        "src/shared/bots/bot-skill-projects.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "src/shared/agent-status/identity/agent-kind.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "src/shared/agent-status/presentation/agent-type-label.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "src/shared/agent-launch/catalog/tui-agent-display-names.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "src/shared/agent-launch/startup/agent-startup-update-prompt.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "src/renderer/src/lib/agent-catalog/agent-catalog-entries-primary.ts": {
+          "additions": 6,
+          "accepted_lines": 6
+        },
+        "src/shared/agent-session/lifecycle/launch/agent-session-setup-commands.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "src/renderer/src/i18n/locales/en.json": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "src/shared/agent-launch/catalog/tui-agent.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "src/shared/native-chat/input/commands/native-chat-agent-profiles.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        }
+      }
+    }
+  }
+}
