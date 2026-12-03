@@ -1,0 +1,50 @@
+mobile/src/transport/rpc/rpc-session-liveness-watchdog.ts
+  da39b5fb3541e1e3 13-16,117
+mobile/src/transport/rpc/rpc-session-liveness-watchdog.test.ts
+  da39b5fb3541e1e3 1-53
+mobile/src/transport/relay/mobile-relay-reconnect-controller.test.ts
+  da39b5fb3541e1e3 58-65
+mobile/src/transport/relay/mobile-relay-reconnect-controller.ts
+  da39b5fb3541e1e3 81-83
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "5f35f70370d0b949ab451f4f6975d13e005a8864",
+  "prompts": {
+    "da39b5fb3541e1e3": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "3883c3eb-313f-4d07-b2d7-802c3cefae79",
+        "model": "deepseek-flash"
+      },
+      "human_author": "SoloAI",
+      "messages": [],
+      "total_additions": 72,
+      "total_deletions": 6,
+      "accepted_lines": 69,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "mobile/src/transport/rpc/rpc-session-liveness-watchdog.ts": {
+          "additions": 5,
+          "deletions": 1,
+          "accepted_lines": 5
+        },
+        "mobile/src/transport/relay/mobile-relay-reconnect-controller.ts": {
+          "additions": 3,
+          "deletions": 2,
+          "accepted_lines": 3
+        },
+        "mobile/src/transport/relay/mobile-relay-reconnect-controller.test.ts": {
+          "additions": 8,
+          "accepted_lines": 8
+        },
+        "mobile/src/transport/rpc/rpc-session-liveness-watchdog.test.ts": {
+          "additions": 56,
+          "deletions": 3,
+          "accepted_lines": 53
+        }
+      }
+    }
+  }
+}
