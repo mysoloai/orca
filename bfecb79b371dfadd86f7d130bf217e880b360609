@@ -1,0 +1,37 @@
+src/main/agent-cli-update/agent-cli-updater-process.ts
+  84e2808db3100a44 23-24,26,37-39,41-42,48-49
+src/main/agent-cli-update/agent-cli-update-service.ts
+  84e2808db3100a44 241-243,251-252
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "bfecb79b371dfadd86f7d130bf217e880b360609",
+  "prompts": {
+    "84e2808db3100a44": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_dc531906fffezd5ZQH1OdsM7O7",
+        "model": "unknown"
+      },
+      "human_author": "tinycat",
+      "messages": [],
+      "total_additions": 15,
+      "total_deletions": 5,
+      "accepted_lines": 15,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "src/main/agent-cli-update/agent-cli-update-service.ts": {
+          "additions": 5,
+          "deletions": 1,
+          "accepted_lines": 5
+        },
+        "src/main/agent-cli-update/agent-cli-updater-process.ts": {
+          "additions": 10,
+          "deletions": 4,
+          "accepted_lines": 10
+        }
+      }
+    }
+  }
+}
